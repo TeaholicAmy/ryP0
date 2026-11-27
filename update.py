@@ -107,11 +107,25 @@ source = {
             ),
             "iconURL": ICON_URL,
             "tintColor": "#6366F1",
-            "screenshotURLs": [
-                 "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/1.PNG",
-                 "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/2.PNG",
-                 "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/3.PNG"
-            ],
+            "screenshots": {
+    "iphone": [
+        {
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/1.png",
+            "width": 1206,
+            "height": 2622
+        },
+        {
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/2.png",
+            "width": 1206,
+            "height": 2622
+        },
+        {
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/3.png",
+            "width": 1206,
+            "height": 2622
+        }
+    ]
+},
             "versions": [version_info]
         }
     ],
