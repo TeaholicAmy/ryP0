@@ -5,7 +5,7 @@
   "website": "https://github.com/TeaholicAmy/ryP0",
   "subtitle": "Unofficial ryP0 update source",
   "description": "Automatically tracks official ryP0 releases.",
-  "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+  "iconURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/ryP0-square.png",
   "tintColor": "#6366F1",
   "apps": [
     {
@@ -14,24 +14,24 @@
       "developerName": "Sami-Wali",
       "subtitle": "Discover independent iOS software.",
       "localizedDescription": "Browse repositories and install apps through LiveContainer.",
-      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "iconURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/ryP0-square.png",
       "tintColor": "#6366F1",
       "screenshots": {
         "iphone": [
           {
             "width": 1206,
             "height": 2613,
-            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/1.PNG"
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Apps.PNG"
           },
           {
             "width": 1206,
             "height": 2613,
-            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/2.PNG"
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Updates.PNG"
           },
           {
             "width": 1206,
             "height": 2613,
-            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/3.PNG"
+            "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Add App.PNG"
           }
         ]
       },
