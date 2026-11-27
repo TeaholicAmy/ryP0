@@ -111,17 +111,17 @@ source = {
                 "iphone": [
                 {
                         "width": 1206,
-                        "height": 2622,
+                        "height": 2613,
                         "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/1.PNG"
                 },
                 {
                         "width": 1206,
-                        "height": 2622,
+                        "height": 2613,
                         "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/2.PNG"
                 },
                 {
                         "width": 1206,
-                        "height": 2622,
+                        "height": 2613,
                         "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/3.PNG"
         }
     ]
