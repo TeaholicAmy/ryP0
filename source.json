@@ -6,7 +6,7 @@
   "subtitle": "Unofficial ryP0 update source",
   "description": "Automatically tracks official ryP0 releases.",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0/main/assets/icons/ryP0-iOS.png",
-  "tintColor": "#00BFFF",
+  "tintColor": "#6366F1",
   "apps": [
     {
       "name": "ryP0",
@@ -15,7 +15,7 @@
       "subtitle": "Discover independent iOS software.",
       "localizedDescription": "Browse repositories and install apps through LiveContainer.",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0/main/assets/icons/ryP0-iOS.png",
-      "tintColor": "#00BFFF",
+      "tintColor": "#6366F1",
       "versions": [
         {
           "version": "2.3.2",
