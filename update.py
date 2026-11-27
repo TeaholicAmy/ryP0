@@ -14,7 +14,7 @@ SOURCE_URL = (
 )
 ICON_URL = (
     "https://raw.githubusercontent.com/"
-    "LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png"
+    "TeaholicAmy/ryP0/main/ryP0-square.png"
 )
 headers = {
     "User-Agent": "ryP0-SideStore-Updater",
@@ -111,17 +111,17 @@ source = {
                 {
                         "width": 1206,
                         "height": 2613,
-                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/1.PNG"
+                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Apps.PNG"
                 },
                 {
                         "width": 1206,
                         "height": 2613,
-                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/2.PNG"
+                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Updates.PNG"
                 },
                 {
                         "width": 1206,
                         "height": 2613,
-                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/3.PNG"
+                        "imageURL": "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/screenshots/Add App.PNG"
         }
     ]
 },
