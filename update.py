@@ -38,7 +38,7 @@ release = fetch_json(
 asset = next(
     (
         item for item in release["assets"]
-        if item["name"].lower() == "ryp0-unsigned.ipa"
+        if item["name"].lower().endswith(".ipa")
     ),
     None
 )
