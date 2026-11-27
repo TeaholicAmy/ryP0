@@ -94,7 +94,7 @@ source = {
     "subtitle": "Unofficial ryP0 update source",
     "description": "Automatically tracks official ryP0 releases.",
     "iconURL": ICON_URL,
-    "tintColor": "#00BFFF",
+    "tintColor": "#6366F1",
     "apps": [
         {
             "name": "ryP0",
@@ -106,7 +106,7 @@ source = {
                 "through LiveContainer."
             ),
             "iconURL": ICON_URL,
-            "tintColor": "#00BFFF",
+            "tintColor": "#6366F1",
             "versions": [version_info]
         }
     ],
