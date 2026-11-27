@@ -13,10 +13,8 @@ SOURCE_URL = (
     "TeaholicAmy/ryP0/main/source.json"
 )
 ICON_URL = (
-    "https://raw.githubusercontent.com/"
-    "Sami-Wali/ryP0/main/assets/icons/ryP0-iOS.png"
+    "https://raw.githubusercontent.com/TeaholicAmy/ryP0/main/icon.png"
 )
-
 headers = {
     "User-Agent": "ryP0-SideStore-Updater",
     "Accept": "application/vnd.github+json"
