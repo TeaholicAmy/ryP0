@@ -14,7 +14,7 @@ SOURCE_URL = (
 )
 ICON_URL = (
     "https://raw.githubusercontent.com/"
-    "TeaholicAmy/ryP0/main/icon.png"
+    "TeaholicAmy/ryP0/main/icon.png?v=2"
 )
 headers = {
     "User-Agent": "ryP0-SideStore-Updater",
